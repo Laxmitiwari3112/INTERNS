@@ -34,7 +34,7 @@ export default function Leaderboard() {
           {leaders.map((user, i) => (
             <tr key={i}>
               <td>{user.name}</td>
-              <td style={{ textAlign: "right" }}>${user.donations}</td>
+              <td style={{ textAlign: "right" }}>₹{user.donations}</td>
             </tr>
           ))}
         </tbody>

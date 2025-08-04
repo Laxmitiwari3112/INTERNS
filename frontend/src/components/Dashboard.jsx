@@ -25,7 +25,7 @@ export default function Dashboard() {
       <h1>Dashboard</h1>
       <p><strong>Name:</strong> {user.name}</p>
       <p><strong>Referral Code:</strong> {user.referralCode}</p>
-      <p><strong>Total Donations Raised:</strong> ${user.totalDonations}</p>
+      <p><strong>Total Donations Raised:</strong> ₹{user.totalDonations}</p>
 
       <h2>Rewards / Unlockables</h2>
       <ul>
